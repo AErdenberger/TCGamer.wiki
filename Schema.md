@@ -18,10 +18,14 @@
 
 **Cards**
 
+***
+
 | column name  | data type  | Details |
 |---|---|---|
 | `id`  |  bigint | not null, primary key  |
 | `name`  | string  |  not null, indexed, unique |
-| `game` | string  | not null, indexed unique  |
+| `game` | string  | not null, indexed  |
+| `rarity` | string | not null, indexed |
 | `printing` | string | not null |
+| `foil1 | boolean | not null |
 | `price` | float | not null |
