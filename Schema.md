@@ -1,4 +1,4 @@
-**Users**
+***Users***
 
 ***
 
@@ -15,3 +15,4 @@
 * index on `session_token, unique: true`
 * `has_one: Cart`
 * `has_many: Comments`
+
