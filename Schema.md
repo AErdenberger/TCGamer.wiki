@@ -47,7 +47,19 @@
 
 * `author_id references users`
 * index on `author_id`
-* `belongs_to author_id`
+* `belongs_to: author_id`
 * `card_id references cards`
 * index on `card_id`
-* `belongs_to card_id`
+* `belongs_to: card_id`
+
+**Cart**
+
+| column name  | data type  | Details |
+|---|---|---|
+| `id` |  bigint | not null, primary key  |
+| `buyer_id` | bigint  | not null, indexed, foreign key  |
+
+* `buyer_id references users`
+* index on `buyer_id`
+* `belongs_to buyer_id`
+* 'has_many: cards`
