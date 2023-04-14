@@ -23,9 +23,13 @@
 | column name  | data type  | Details |
 |---|---|---|
 | `id`  |  bigint | not null, primary key  |
-| `name`  | string  |  not null, indexed, unique |
+| `name`  | string  | not null, indexed |
 | `game` | string  | not null, indexed  |
-| `rarity` | string | not null, indexed |
+| `rarity` | string | not null |
 | `printing` | string | not null |
-| `foil1 | boolean | not null |
+| `foil` | boolean | not null |
 | `price` | float | not null |
+
+* index on `name`
+* index on `game`
+* `belongs_to: cart`
