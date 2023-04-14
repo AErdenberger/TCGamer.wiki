@@ -54,6 +54,8 @@
 
 **Cart**
 
+***
+
 | column name  | data type  | Details |
 |---|---|---|
 | `id` |  bigint | not null, primary key  |
