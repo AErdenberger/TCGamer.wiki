@@ -1,4 +1,4 @@
-***Users***
+**Users**
 
 ***
 
@@ -16,3 +16,12 @@
 * `has_one: Cart`
 * `has_many: Comments`
 
+**Cards**
+
+| column name  | data type  | Details |
+|---|---|---|
+| `id`  |  bigint | not null, primary key  |
+| `name`  | string  |  not null, indexed, unique |
+| `game` | string  | not null, indexed unique  |
+| `printing` | string | not null |
+| `price` | float | not null |
