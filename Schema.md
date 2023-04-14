@@ -33,3 +33,21 @@
 * index on `name`
 * index on `game`
 * `belongs_to: cart`
+
+**Comments**
+
+***
+
+| column name  | data type  | Details |
+|---|---|---|
+| `id` |  bigint | not null, primary key  |
+| `body`  | text  |  not null |
+| `author_id` | bigint  | not null, indexed, foreign key  |
+| `card_id` | bigint | not null, indexed, foreign key |
+
+* `author_id references users`
+* index on `author_id`
+* `belongs_to author_id`
+* `card_id references cards`
+* index on `card_id`
+* `belongs_to card_id`
