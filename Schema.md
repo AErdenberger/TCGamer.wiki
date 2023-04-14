@@ -62,4 +62,4 @@
 * `buyer_id references users`
 * index on `buyer_id`
 * `belongs_to buyer_id`
-* 'has_many: cards`
+* `has_many: cards`
