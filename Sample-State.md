@@ -1,3 +1,4 @@
+```json
 {
 	entities: {
 		users: {
@@ -19,8 +20,7 @@
                 body: "This went really well in my Ghave EDH deck!"
                 author_id: 1
                 card_id: 543
-	}.
-
+	}
 	session: {
 		currentUser: 1
 	},
@@ -33,3 +33,4 @@
 		postErrors: []
 	}
 }
+```
