@@ -8,9 +8,10 @@ TCGamer, a clone of TCGPlayer, is a storefront for multiple Trading Card Games, 
 * Users can Sign-up, Log in, and Log out
 * Users can't use certain features without logging in (comments and saving cards for later purchase)
 
-3. Card Search
+3. Cards
 * Look up cards in the site
-* Integrate TCGPlayer API to seed database for searches
+* Add cards to a cart
+* Seeded with all standard legal Magic the Gathering cards
 
 4. Add, Clear, and Buy from Cart
 
@@ -20,7 +21,7 @@ TCGamer, a clone of TCGPlayer, is a storefront for multiple Trading Card Games, 
 * Any user can view the comments on cards
 
 6. Profile
-* SAves user information for ease of future purchases
+* Saves user information for ease of future purchases
 * User can favorite cards for easier searches later
 
 7. Production ReadMe
