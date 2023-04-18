@@ -1,0 +1,16 @@
+* `/login`
+     * `SessionForm`
+* `/signup`
+     * `SessionForm`
+* `/cards/index`
+     * `CardIndex`
+* `/cards/:cardId`
+     * `CardComponent`
+* `user/:userId`
+     * `ProfileComponent`
+* `/cards/comment/:commentId`
+     * `CommentComponent`
+* `/cards/comment/new`
+     * `CommentForm`
+* `/cards/:commentId/edit`
+     * `CommentForm`
