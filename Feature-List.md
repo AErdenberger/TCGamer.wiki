@@ -19,6 +19,7 @@ TCGamer, a clone of TCGPlayer, is a storefront for multiple Trading Card Games, 
 * Logged in users can put comments on card pages
 * Logged in users can like other comments
 * Any user can view the comments on cards
+* Users can edit and delete their own comments
 
 6. Profile
 * Saves user information for ease of future purchases
