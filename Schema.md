@@ -1,4 +1,4 @@
-**Users**
+`users`
 
 ***
 
@@ -16,7 +16,7 @@
 * `has_one: Cart`
 * `has_many: Comments`
 
-**Cards**
+`cards`
 
 ***
 
@@ -25,6 +25,7 @@
 | `id`  |  bigint | not null, primary key  |
 | `name`  | string  | not null, indexed |
 | `game` | string  | not null, indexed  |
+| `image_url` | string | not null |
 | `rarity` | string | not null |
 | `printing` | string | not null |
 | `foil` | boolean | not null |
@@ -34,7 +35,7 @@
 * index on `game`
 * `belongs_to: cart`
 
-**Comments**
+`comments`
 
 ***
 
@@ -52,7 +53,7 @@
 * index on `card_id`
 * `belongs_to: card_id`
 
-**Cart**
+`cart`
 
 ***
 
