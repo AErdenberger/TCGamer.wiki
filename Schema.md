@@ -53,7 +53,7 @@
 * index on `card_id`
 * `belongs_to: card_id`
 
-`cart`
+`cart_items`
 
 ***
 
