@@ -1,10 +1,8 @@
 ## HTML
-***
 
 * `GET / ` - `StaticPagesController#FrontendIndex`
 
-## API Endpoint
-***
+## API Endpoints
 
 ## Users
 
@@ -21,3 +19,9 @@
 
 * `GET /api/cards` - Show all of the cards
 * `GET /api/cards/card_id ` - Show a specific card
+
+## Comments
+
+* `GET /api/cards/comments` - Show all comments on a card
+* `POST /api/cards/comments` - Create a comment on a card
+* `DELETE /api/cards/comments` - Remove your own comment on a card
