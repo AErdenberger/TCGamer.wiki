@@ -13,7 +13,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_one: Cart`
+* `has_many: Cart_Items`
 * `has_many: Comments`
 
 # `cards`
@@ -33,7 +33,7 @@
 
 * index on `name`
 * index on `game`
-* `belongs_to: cart`
+* `belongs_to: Cart_Items`
 
 # `comments`
 
