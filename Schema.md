@@ -35,7 +35,7 @@
 * index on `game`
 * `belongs_to: cart`
 
-`comments`
+# `comments`
 
 ***
 
