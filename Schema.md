@@ -1,4 +1,4 @@
-`users`
+# `users`
 
 ***
 
@@ -16,7 +16,7 @@
 * `has_one: Cart`
 * `has_many: Comments`
 
-`cards`
+# `cards`
 
 ***
 
@@ -53,7 +53,7 @@
 * index on `card_id`
 * `belongs_to: card_id`
 
-`cart_items`
+# `cart_items`
 
 ***
 
