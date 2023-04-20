@@ -25,6 +25,7 @@
                 cart_items: {
                     id: 1,
                     buyer_id: 1,
+                    card_id: 543,
                     quantity: 1
 	}
 	session: {
