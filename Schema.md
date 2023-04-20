@@ -61,9 +61,12 @@
 |---|---|---|
 | `id` |  bigint | not null, primary key  |
 | `buyer_id` | bigint  | not null, indexed, foreign key  |
+| `card_id` | bigint | not null, indexed, foreign key |
 | `quantity` | int | not null |
 
 * `buyer_id references users`
 * index on `buyer_id`
 * `belongs_to buyer_id`
-* `has_many: cards`
+* `card_id references cards`
+* index on `card_id`
+* `belongs_to card_id`
