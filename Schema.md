@@ -61,6 +61,7 @@
 |---|---|---|
 | `id` |  bigint | not null, primary key  |
 | `buyer_id` | bigint  | not null, indexed, foreign key  |
+| `quantity` | int | not null |
 
 * `buyer_id references users`
 * index on `buyer_id`
