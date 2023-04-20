@@ -1,16 +1,16 @@
+* `/`
+     * 'Splash`
 * `/login`
      * `SessionForm`
 * `/signup`
      * `SessionForm`
-* `/cards/index`
-     * `CardIndex`
+* `/cards/search`
+     * `CardSearch`
 * `/cards/:cardId`
      * `CardComponent`
+     * `CommentForm`
+     * `CommentComponent`
 * `user/:userId`
      * `ProfileComponent`
-* `/cards/comment/:commentId`
-     * `CommentComponent`
-* `/cards/comment/new`
-     * `CommentForm`
-* `/cards/:commentId/edit`
-     * `CommentForm`
+* `/user/cart/`
+     * `CartComponent`
