@@ -28,7 +28,6 @@
 | `image_url` | string | not null |
 | `set` | string | not null |
 | `rarity` | string | not null |
-| `printing` | string | not null |
 | `foil` | boolean | not null |
 | `price` | float | not null |
 
